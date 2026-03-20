@@ -1,1 +1,1 @@
-export default {};
+仕入れ判定アプリ
